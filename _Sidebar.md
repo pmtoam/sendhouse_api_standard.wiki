@@ -7,6 +7,6 @@
     * [账号验证](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E8%B4%A6%E5%8F%B7%E9%AA%8C%E8%AF%81)
 * 房源接口文档
     * 发布房源
-        * [出售住宅房源]()
+        * [出售住宅房源](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E5%87%BA%E5%94%AE%E4%BD%8F%E5%AE%85%E6%88%BF%E6%BA%90)
     * 下架房源
 * [错误代码](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
