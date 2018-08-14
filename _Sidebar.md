@@ -8,4 +8,4 @@
 * 房源接口文档
     * 发布房源
     * 下架房源
-* [错误类型](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
+* [错误代码](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
