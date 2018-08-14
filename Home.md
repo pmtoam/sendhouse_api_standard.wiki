@@ -11,7 +11,7 @@ Welcome to the 《发房接口对接规范》 wiki!
     * 发布房源
         * [出售住宅房源](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E5%87%BA%E5%94%AE%E4%BD%8F%E5%AE%85%E6%88%BF%E6%BA%90)
     * [下架房源](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E4%B8%8B%E6%9E%B6%E6%88%BF%E6%BA%90)
-    * 小区匹配
+    * [小区匹配](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E5%B0%8F%E5%8C%BA%E5%8C%B9%E9%85%8D)
 * 账号接口文档
     * 权限查询
 * [错误代码](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E9%94%99%E8%AF%AF%E4%BB%A3%E7%A0%81)
