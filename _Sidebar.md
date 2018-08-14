@@ -1,9 +1,7 @@
 ## 目录
 
-
-* 用户登录
-    * [用户登录](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E7%99%BB%E5%BD%95)
-        * [用户登录](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E7%99%BB%E5%BD%95)
-* [发布房源](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E7%99%BB%E5%BD%95)
-* [下架房源](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E7%99%BB%E5%BD%95)
-
+* 服务接口地址
+* 授权接口文档
+* 房源接口文档
+    * 发布房源
+    * 下架房源
