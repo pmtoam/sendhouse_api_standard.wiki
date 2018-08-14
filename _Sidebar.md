@@ -1,6 +1,6 @@
 ## 目录
 
-* 准备
+* 对接准备
     * [分配KEY](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E5%88%86%E9%85%8DKEY)
     * [服务接口地址](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E6%9C%8D%E5%8A%A1%E6%8E%A5%E5%8F%A3%E5%9C%B0%E5%9D%80)
 * 授权接口文档
