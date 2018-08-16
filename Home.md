@@ -4,7 +4,7 @@ Welcome to the 《发房接口对接规范》 wiki!
 
 * 对接准备
     * [分配KEY](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E5%88%86%E9%85%8DKEY)
-    * [服务接口地址](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E6%9C%8D%E5%8A%A1%E6%8E%A5%E5%8F%A3%E5%9C%B0%E5%9D%80)
+    * [服务地址(可选)](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E6%9C%8D%E5%8A%A1%E6%8E%A5%E5%8F%A3%E5%9C%B0%E5%9D%80)
 * 授权接口文档
     * [账号验证](https://github.com/pmtoam/sendhouse_api_standard/wiki/%E8%B4%A6%E5%8F%B7%E9%AA%8C%E8%AF%81)
 * 房源接口文档
